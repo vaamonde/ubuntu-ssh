@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — Ubuntu SSH Manager</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="login">
+    <form id="f" class="card" autocomplete="on">
+      <h1>Ubuntu SSH Manager</h1>
+      <p class="muted">Cliente SSH web e configuração do OpenSSH, TCP Wrappers, UFW, Fail2Ban e AuditD.</p>
+      <label>Usuário<input id="u" name="username" autocomplete="username" autofocus required></label>
+      <label>Senha<input id="p" name="password" type="password" autocomplete="current-password" required></label>
+      <div id="err" class="err-text" role="alert"></div>
+      <button class="primary" type="submit">Entrar</button>
+      <p class="muted small" style="margin-top:14px">Primeiro acesso: <code>admin</code> / <code>admin</code> (a troca da senha é obrigatória). Projeto acadêmico, sem segurança de nível empresarial.</p>
+    </form>
+  </div>
+  <script src="/js/login.js"></script>
+</body>
+</html>
